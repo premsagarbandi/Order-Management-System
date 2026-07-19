@@ -1,0 +1,59 @@
+2026-07-15T15:21:56.957+05:30  INFO 12220 --- [OrderManagement] [restartedMain] c.flmfoods.OrderManagementApplication    : Starting OrderManagementApplication using Java 25.0.1 with PID 12220 (C:\Users\prems\Downloads\OrderManagement\OrderManagement\target\classes started by PremSagar in C:\Users\prems\Downloads\OrderManagement\OrderManagement)
+2026-07-15T15:21:56.971+05:30  INFO 12220 --- [OrderManagement] [restartedMain] c.flmfoods.OrderManagementApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-07-15T15:21:57.111+05:30  INFO 12220 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-15T15:21:57.112+05:30  INFO 12220 --- [OrderManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-15T15:21:58.893+05:30  INFO 12220 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-15T15:21:58.969+05:30  INFO 12220 --- [OrderManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 63 ms. Found 2 JPA repository interfaces.
+2026-07-15T15:22:00.532+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-07-15T15:22:00.564+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-15T15:22:00.565+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2026-07-15T15:22:00.636+05:30  INFO 12220 --- [OrderManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3522 ms
+2026-07-15T15:22:01.302+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-15T15:22:01.408+05:30  INFO 12220 --- [OrderManagement] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2026-07-15T15:22:01.996+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-15T15:22:02.037+05:30  INFO 12220 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-15T15:22:02.628+05:30  INFO 12220 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b5fc3a2
+2026-07-15T15:22:02.630+05:30  INFO 12220 --- [OrderManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-15T15:22:02.795+05:30  INFO 12220 --- [OrderManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/flmfoods]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.45
+	Default catalog/schema: flmfoods/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-15T15:22:04.081+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-15T15:22:04.245+05:30  INFO 12220 --- [OrderManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-15T15:22:04.575+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-15T15:22:05.814+05:30  WARN 12220 --- [OrderManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-15T15:22:07.371+05:30  WARN 12220 --- [OrderManagement] [restartedMain] i.m.c.i.b.cache.CaffeineCacheMetrics     : The cache 'items' is not recording statistics. No meters except 'cache.size' will be registered. Call 'Caffeine#recordStats()' prior to building the cache for metrics to be recorded.
+2026-07-15T15:22:07.768+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-07-15T15:22:07.905+05:30  INFO 12220 --- [OrderManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-07-15T15:22:07.922+05:30  INFO 12220 --- [OrderManagement] [restartedMain] c.flmfoods.OrderManagementApplication    : Started OrderManagementApplication in 11.631 seconds (process running for 12.536)
+2026-07-15T15:22:08.039+05:30  WARN 12220 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-07-15T15:22:08.040+05:30  WARN 12220 --- [OrderManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-07-15T15:23:13.369+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-15T15:23:13.369+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-15T15:23:13.373+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-07-15T15:23:14.649+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 660 ms
+2026-07-15T15:24:03.831+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-1] com.flmfoods.aspect.LoggingAspect        : Entering into the method: getAllItems
+2026-07-15T15:24:03.993+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-1] com.flmfoods.aspect.LoggingAspect        : returning from the method: getAllItems
+2026-07-15T15:24:32.468+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-7] com.flmfoods.aspect.LoggingAspect        : Entering into the method: getItem
+2026-07-15T15:24:32.468+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-7] com.flmfoods.aspect.LoggingAspect        : Entering into a method
+2026-07-15T15:24:32.496+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-7] com.flmfoods.aspect.LoggingAspect        : Returning from method
+2026-07-15T15:24:32.496+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-7] com.flmfoods.aspect.LoggingAspect        : returning from the method: getItem
+2026-07-15T15:24:42.655+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-5] com.flmfoods.aspect.LoggingAspect        : Entering into the method: getItem
+2026-07-15T15:24:42.655+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-5] com.flmfoods.aspect.LoggingAspect        : Entering into a method
+2026-07-15T15:24:42.666+05:30 ERROR 12220 --- [OrderManagement] [http-nio-8080-exec-5] com.flmfoods.aspect.LoggingAspect        : Encountered exception: Item not found with ID: 5
+2026-07-15T15:24:42.667+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-5] com.flmfoods.aspect.LoggingAspect        : returning from the method: getItem
+2026-07-15T15:24:42.674+05:30  WARN 12220 --- [OrderManagement] [http-nio-8080-exec-5] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.flmfoods.exceptions.ItemNotFoundException: Item not found with ID: 5]
+2026-07-15T15:24:51.948+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-9] com.flmfoods.aspect.LoggingAspect        : Entering into the method: getItem
+2026-07-15T15:24:51.950+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-9] com.flmfoods.aspect.LoggingAspect        : Entering into a method
+2026-07-15T15:24:51.958+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-9] com.flmfoods.aspect.LoggingAspect        : Returning from method
+2026-07-15T15:24:51.958+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-9] com.flmfoods.aspect.LoggingAspect        : returning from the method: getItem
+2026-07-15T15:53:09.491+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-10] com.flmfoods.aspect.LoggingAspect        : Entering into the method: getAllItems
+2026-07-15T15:53:09.520+05:30  INFO 12220 --- [OrderManagement] [http-nio-8080-exec-10] com.flmfoods.aspect.LoggingAspect        : returning from the method: getAllItems
